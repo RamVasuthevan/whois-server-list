@@ -1,5 +1,9 @@
 [
   {
+    "domain": "aaa",
+    "whois_server_url": "whois.nic.aaa"
+  },
+  {
     "domain": "aarp",
     "whois_server_url": "whois.nic.aarp"
   },
@@ -10,10 +14,6 @@
   {
     "domain": "abbott",
     "whois_server_url": "whois.nic.abbott"
-  },
-  {
-    "domain": "abbvie",
-    "whois_server_url": "whois.nic.abbvie"
   },
   {
     "domain": "abc",
@@ -32,10 +32,6 @@
     "whois_server_url": "whois.nic.ac"
   },
   {
-    "domain": "academy",
-    "whois_server_url": "whois.nic.academy"
-  },
-  {
     "domain": "accenture",
     "whois_server_url": "whois.nic.accenture"
   },
@@ -44,24 +40,12 @@
     "whois_server_url": "whois.nic.accountant"
   },
   {
-    "domain": "accountants",
-    "whois_server_url": "whois.nic.accountants"
-  },
-  {
     "domain": "aco",
     "whois_server_url": "whois.nic.aco"
   },
   {
-    "domain": "actor",
-    "whois_server_url": "whois.nic.actor"
-  },
-  {
     "domain": "ad",
     "whois_server_url": "whois.nic.ad"
-  },
-  {
-    "domain": "ads",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "adult",
@@ -100,20 +84,12 @@
     "whois_server_url": "whois.nic.agakhan"
   },
   {
-    "domain": "agency",
-    "whois_server_url": "whois.nic.agency"
-  },
-  {
     "domain": "ai",
     "whois_server_url": "whois.nic.ai"
   },
   {
     "domain": "airbus",
     "whois_server_url": "whois.nic.airbus"
-  },
-  {
-    "domain": "airforce",
-    "whois_server_url": "whois.nic.airforce"
   },
   {
     "domain": "airtel",
@@ -156,10 +132,6 @@
     "whois_server_url": "whois.amnic.net"
   },
   {
-    "domain": "amazon",
-    "whois_server_url": "whois.nic.amazon"
-  },
-  {
     "domain": "americanfamily",
     "whois_server_url": "whois.nic.americanfamily"
   },
@@ -170,10 +142,6 @@
   {
     "domain": "amsterdam",
     "whois_server_url": "whois.nic.amsterdam"
-  },
-  {
-    "domain": "android",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "anquan",
@@ -188,18 +156,6 @@
     "whois_server_url": "whois.nic.aol"
   },
   {
-    "domain": "apartments",
-    "whois_server_url": "whois.nic.apartments"
-  },
-  {
-    "domain": "app",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "apple",
-    "whois_server_url": "whois.nic.apple"
-  },
-  {
     "domain": "aquarelle",
     "whois_server_url": "whois.nic.aquarelle"
   },
@@ -210,14 +166,6 @@
   {
     "domain": "arab",
     "whois_server_url": "whois.nic.arab"
-  },
-  {
-    "domain": "archi",
-    "whois_server_url": "whois.nic.archi"
-  },
-  {
-    "domain": "army",
-    "whois_server_url": "whois.nic.army"
   },
   {
     "domain": "arpa",
@@ -244,32 +192,16 @@
     "whois_server_url": "whois.nic.asia"
   },
   {
-    "domain": "associates",
-    "whois_server_url": "whois.nic.associates"
-  },
-  {
     "domain": "at",
     "whois_server_url": "whois.nic.at"
-  },
-  {
-    "domain": "attorney",
-    "whois_server_url": "whois.nic.attorney"
   },
   {
     "domain": "au",
     "whois_server_url": "whois.auda.org.au"
   },
   {
-    "domain": "auction",
-    "whois_server_url": "whois.nic.auction"
-  },
-  {
     "domain": "audi",
     "whois_server_url": "whois.nic.audi"
-  },
-  {
-    "domain": "audible",
-    "whois_server_url": "whois.nic.audible"
   },
   {
     "domain": "audio",
@@ -278,10 +210,6 @@
   {
     "domain": "auspost",
     "whois_server_url": "whois.nic.auspost"
-  },
-  {
-    "domain": "author",
-    "whois_server_url": "whois.nic.author"
   },
   {
     "domain": "auto",
@@ -296,16 +224,8 @@
     "whois_server_url": "whois.nic.aw"
   },
   {
-    "domain": "aws",
-    "whois_server_url": "whois.nic.aws"
-  },
-  {
     "domain": "ax",
     "whois_server_url": "whois.ax"
-  },
-  {
-    "domain": "azure",
-    "whois_server_url": "whois.nic.azure"
   },
   {
     "domain": "baby",
@@ -314,10 +234,6 @@
   {
     "domain": "baidu",
     "whois_server_url": "whois.gtld.knet.cn"
-  },
-  {
-    "domain": "band",
-    "whois_server_url": "whois.nic.band"
   },
   {
     "domain": "bank",
@@ -344,10 +260,6 @@
     "whois_server_url": "whois.nic.barefoot"
   },
   {
-    "domain": "bargains",
-    "whois_server_url": "whois.nic.bargains"
-  },
-  {
     "domain": "baseball",
     "whois_server_url": "whois.nic.baseball"
   },
@@ -370,10 +282,6 @@
   {
     "domain": "bbt",
     "whois_server_url": "whois.nic.bbt"
-  },
-  {
-    "domain": "bbva",
-    "whois_server_url": "whois.nic.bbva"
   },
   {
     "domain": "bcg",
@@ -400,10 +308,6 @@
     "whois_server_url": "whois.nic.beer"
   },
   {
-    "domain": "bentley",
-    "whois_server_url": "whois.nic.bentley"
-  },
-  {
     "domain": "berlin",
     "whois_server_url": "whois.nic.berlin"
   },
@@ -416,10 +320,6 @@
     "whois_server_url": "whois.nic.bestbuy"
   },
   {
-    "domain": "bet",
-    "whois_server_url": "whois.nic.bet"
-  },
-  {
     "domain": "bf",
     "whois_server_url": "whois.registre.bf"
   },
@@ -429,7 +329,11 @@
   },
   {
     "domain": "bh",
-    "whois_server_url": "whois.nic.bh"
+    "whois_server_url": "whois.bhregistry.bh"
+  },
+  {
+    "domain": "bharti",
+    "whois_server_url": "whois.nic.bharti"
   },
   {
     "domain": "bi",
@@ -444,32 +348,12 @@
     "whois_server_url": "whois.nic.bid"
   },
   {
-    "domain": "bike",
-    "whois_server_url": "whois.nic.bike"
-  },
-  {
-    "domain": "bing",
-    "whois_server_url": "whois.nic.bing"
-  },
-  {
-    "domain": "bingo",
-    "whois_server_url": "whois.nic.bingo"
-  },
-  {
-    "domain": "bio",
-    "whois_server_url": "whois.nic.bio"
-  },
-  {
     "domain": "biz",
     "whois_server_url": "whois.nic.biz"
   },
   {
     "domain": "bj",
     "whois_server_url": "whois.nic.bj"
-  },
-  {
-    "domain": "black",
-    "whois_server_url": "whois.nic.black"
   },
   {
     "domain": "blackfriday",
@@ -486,10 +370,6 @@
   {
     "domain": "bloomberg",
     "whois_server_url": "whois.nic.bloomberg"
-  },
-  {
-    "domain": "blue",
-    "whois_server_url": "whois.nic.blue"
   },
   {
     "domain": "bm",
@@ -528,20 +408,8 @@
     "whois_server_url": "whois.nic.bofa"
   },
   {
-    "domain": "bom",
-    "whois_server_url": "whois.gtlds.nic.br"
-  },
-  {
     "domain": "bond",
     "whois_server_url": "whois.nic.bond"
-  },
-  {
-    "domain": "boo",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "book",
-    "whois_server_url": "whois.nic.book"
   },
   {
     "domain": "bosch",
@@ -556,14 +424,6 @@
     "whois_server_url": "whois.nic.boston"
   },
   {
-    "domain": "bot",
-    "whois_server_url": "whois.nic.bot"
-  },
-  {
-    "domain": "boutique",
-    "whois_server_url": "whois.nic.boutique"
-  },
-  {
     "domain": "box",
     "whois_server_url": "whois.nic.box"
   },
@@ -576,40 +436,8 @@
     "whois_server_url": "whois.nic.bradesco"
   },
   {
-    "domain": "bridgestone",
-    "whois_server_url": "whois.nic.bridgestone"
-  },
-  {
-    "domain": "broadway",
-    "whois_server_url": "whois.nic.broadway"
-  },
-  {
-    "domain": "broker",
-    "whois_server_url": "whois.nic.broker"
-  },
-  {
-    "domain": "brother",
-    "whois_server_url": "whois.nic.brother"
-  },
-  {
-    "domain": "brussels",
-    "whois_server_url": "whois.nic.brussels"
-  },
-  {
     "domain": "build",
     "whois_server_url": "whois.nic.build"
-  },
-  {
-    "domain": "builders",
-    "whois_server_url": "whois.nic.builders"
-  },
-  {
-    "domain": "business",
-    "whois_server_url": "whois.nic.business"
-  },
-  {
-    "domain": "buy",
-    "whois_server_url": "whois.nic.buy"
   },
   {
     "domain": "buzz",
@@ -632,44 +460,12 @@
     "whois_server_url": "whois.cira.ca"
   },
   {
-    "domain": "cab",
-    "whois_server_url": "whois.nic.cab"
-  },
-  {
-    "domain": "cafe",
-    "whois_server_url": "whois.nic.cafe"
-  },
-  {
-    "domain": "cal",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "call",
-    "whois_server_url": "whois.nic.call"
-  },
-  {
     "domain": "cam",
     "whois_server_url": "whois.nic.cam"
   },
   {
-    "domain": "camera",
-    "whois_server_url": "whois.nic.camera"
-  },
-  {
-    "domain": "camp",
-    "whois_server_url": "whois.nic.camp"
-  },
-  {
-    "domain": "canon",
-    "whois_server_url": "whois.nic.canon"
-  },
-  {
     "domain": "capetown",
     "whois_server_url": "whois.nic.capetown"
-  },
-  {
-    "domain": "capital",
-    "whois_server_url": "whois.nic.capital"
   },
   {
     "domain": "capitalone",
@@ -678,22 +474,6 @@
   {
     "domain": "car",
     "whois_server_url": "whois.nic.car"
-  },
-  {
-    "domain": "cards",
-    "whois_server_url": "whois.nic.cards"
-  },
-  {
-    "domain": "care",
-    "whois_server_url": "whois.nic.care"
-  },
-  {
-    "domain": "career",
-    "whois_server_url": "whois.nic.career"
-  },
-  {
-    "domain": "careers",
-    "whois_server_url": "whois.nic.careers"
   },
   {
     "domain": "cars",
@@ -708,20 +488,8 @@
     "whois_server_url": "whois.nic.case"
   },
   {
-    "domain": "cash",
-    "whois_server_url": "whois.nic.cash"
-  },
-  {
-    "domain": "casino",
-    "whois_server_url": "whois.nic.casino"
-  },
-  {
     "domain": "cat",
     "whois_server_url": "whois.nic.cat"
-  },
-  {
-    "domain": "catering",
-    "whois_server_url": "whois.nic.catering"
   },
   {
     "domain": "catholic",
@@ -734,10 +502,6 @@
   {
     "domain": "cc",
     "whois_server_url": "ccwhois.verisign-grs.com"
-  },
-  {
-    "domain": "center",
-    "whois_server_url": "whois.nic.center"
   },
   {
     "domain": "ceo",
@@ -768,20 +532,8 @@
     "whois_server_url": "whois.nic.chanel"
   },
   {
-    "domain": "channel",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "charity",
     "whois_server_url": "whois.nic.charity"
-  },
-  {
-    "domain": "chat",
-    "whois_server_url": "whois.nic.chat"
-  },
-  {
-    "domain": "cheap",
-    "whois_server_url": "whois.nic.cheap"
   },
   {
     "domain": "chintai",
@@ -792,14 +544,6 @@
     "whois_server_url": "whois.nic.christmas"
   },
   {
-    "domain": "chrome",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "church",
-    "whois_server_url": "whois.nic.church"
-  },
-  {
     "domain": "ci",
     "whois_server_url": "whois.nic.ci"
   },
@@ -808,44 +552,20 @@
     "whois_server_url": "whois.nic.cipriani"
   },
   {
-    "domain": "circle",
-    "whois_server_url": "whois.nic.circle"
-  },
-  {
     "domain": "citadel",
     "whois_server_url": "whois.nic.citadel"
-  },
-  {
-    "domain": "city",
-    "whois_server_url": "whois.nic.city"
   },
   {
     "domain": "cl",
     "whois_server_url": "whois.nic.cl"
   },
   {
-    "domain": "claims",
-    "whois_server_url": "whois.nic.claims"
-  },
-  {
-    "domain": "cleaning",
-    "whois_server_url": "whois.nic.cleaning"
-  },
-  {
     "domain": "click",
-    "whois_server_url": "whois.nic.click"
-  },
-  {
-    "domain": "clinic",
-    "whois_server_url": "whois.nic.clinic"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "clinique",
     "whois_server_url": "whois.nic.clinique"
-  },
-  {
-    "domain": "clothing",
-    "whois_server_url": "whois.nic.clothing"
   },
   {
     "domain": "cloud",
@@ -860,24 +580,16 @@
     "whois_server_url": "whois.nic.clubmed"
   },
   {
+    "domain": "cm",
+    "whois_server_url": "whois.nic.cm"
+  },
+  {
     "domain": "cn",
     "whois_server_url": "whois.cnnic.cn"
   },
   {
     "domain": "co",
-    "whois_server_url": "whois.nic.co"
-  },
-  {
-    "domain": "coach",
-    "whois_server_url": "whois.nic.coach"
-  },
-  {
-    "domain": "codes",
-    "whois_server_url": "whois.nic.codes"
-  },
-  {
-    "domain": "coffee",
-    "whois_server_url": "whois.nic.coffee"
+    "whois_server_url": "whois.registry.co"
   },
   {
     "domain": "college",
@@ -896,52 +608,16 @@
     "whois_server_url": "whois.nic.commbank"
   },
   {
-    "domain": "community",
-    "whois_server_url": "whois.nic.community"
-  },
-  {
-    "domain": "company",
-    "whois_server_url": "whois.nic.company"
-  },
-  {
     "domain": "compare",
     "whois_server_url": "whois.nic.compare"
-  },
-  {
-    "domain": "computer",
-    "whois_server_url": "whois.nic.computer"
   },
   {
     "domain": "comsec",
     "whois_server_url": "whois.nic.comsec"
   },
   {
-    "domain": "condos",
-    "whois_server_url": "whois.nic.condos"
-  },
-  {
-    "domain": "construction",
-    "whois_server_url": "whois.nic.construction"
-  },
-  {
-    "domain": "consulting",
-    "whois_server_url": "whois.nic.consulting"
-  },
-  {
-    "domain": "contact",
-    "whois_server_url": "whois.nic.contact"
-  },
-  {
-    "domain": "contractors",
-    "whois_server_url": "whois.nic.contractors"
-  },
-  {
     "domain": "cooking",
     "whois_server_url": "whois.nic.cooking"
-  },
-  {
-    "domain": "cool",
-    "whois_server_url": "whois.nic.cool"
   },
   {
     "domain": "coop",
@@ -953,11 +629,11 @@
   },
   {
     "domain": "country",
-    "whois_server_url": "whois.nic.country"
+    "whois_server_url": "whois.registry.click"
   },
   {
-    "domain": "coupons",
-    "whois_server_url": "whois.nic.coupons"
+    "domain": "coupon",
+    "whois_server_url": "whois.nic.coupon"
   },
   {
     "domain": "courses",
@@ -970,14 +646,6 @@
   {
     "domain": "cr",
     "whois_server_url": "whois.nic.cr"
-  },
-  {
-    "domain": "credit",
-    "whois_server_url": "whois.nic.credit"
-  },
-  {
-    "domain": "creditcard",
-    "whois_server_url": "whois.nic.creditcard"
   },
   {
     "domain": "creditunion",
@@ -1000,10 +668,6 @@
     "whois_server_url": "whois.nic.cruise"
   },
   {
-    "domain": "cruises",
-    "whois_server_url": "whois.nic.cruises"
-  },
-  {
     "domain": "cuisinella",
     "whois_server_url": "whois.nic.cuisinella"
   },
@@ -1016,24 +680,12 @@
     "whois_server_url": "whois.nic.cx"
   },
   {
-    "domain": "cymru",
-    "whois_server_url": "whois.nic.cymru"
-  },
-  {
     "domain": "cyou",
     "whois_server_url": "whois.nic.cyou"
   },
   {
     "domain": "cz",
     "whois_server_url": "whois.nic.cz"
-  },
-  {
-    "domain": "dad",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "dance",
-    "whois_server_url": "whois.nic.dance"
   },
   {
     "domain": "data",
@@ -1044,22 +696,6 @@
     "whois_server_url": "whois.nic.date"
   },
   {
-    "domain": "dating",
-    "whois_server_url": "whois.nic.dating"
-  },
-  {
-    "domain": "datsun",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
-    "domain": "day",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "dclk",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "dds",
     "whois_server_url": "whois.nic.dds"
   },
@@ -1068,24 +704,8 @@
     "whois_server_url": "whois.denic.de"
   },
   {
-    "domain": "deal",
-    "whois_server_url": "whois.nic.deal"
-  },
-  {
     "domain": "dealer",
     "whois_server_url": "whois.nic.dealer"
-  },
-  {
-    "domain": "deals",
-    "whois_server_url": "whois.nic.deals"
-  },
-  {
-    "domain": "degree",
-    "whois_server_url": "whois.nic.degree"
-  },
-  {
-    "domain": "delivery",
-    "whois_server_url": "whois.nic.delivery"
   },
   {
     "domain": "deloitte",
@@ -1096,52 +716,16 @@
     "whois_server_url": "whois.nic.delta"
   },
   {
-    "domain": "democrat",
-    "whois_server_url": "whois.nic.democrat"
-  },
-  {
-    "domain": "dental",
-    "whois_server_url": "whois.nic.dental"
-  },
-  {
-    "domain": "dentist",
-    "whois_server_url": "whois.nic.dentist"
-  },
-  {
-    "domain": "desi",
-    "whois_server_url": "whois.nic.desi"
-  },
-  {
     "domain": "design",
     "whois_server_url": "whois.nic.design"
-  },
-  {
-    "domain": "dev",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "diamonds",
-    "whois_server_url": "whois.nic.diamonds"
   },
   {
     "domain": "diet",
     "whois_server_url": "whois.nic.diet"
   },
   {
-    "domain": "digital",
-    "whois_server_url": "whois.nic.digital"
-  },
-  {
-    "domain": "direct",
-    "whois_server_url": "whois.nic.direct"
-  },
-  {
-    "domain": "directory",
-    "whois_server_url": "whois.nic.directory"
-  },
-  {
-    "domain": "discount",
-    "whois_server_url": "whois.nic.discount"
+    "domain": "discover",
+    "whois_server_url": "whois.nic.discover"
   },
   {
     "domain": "dish",
@@ -1149,7 +733,7 @@
   },
   {
     "domain": "diy",
-    "whois_server_url": "whois.nic.diy"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "dk",
@@ -1160,28 +744,8 @@
     "whois_server_url": "whois.dmdomains.dm"
   },
   {
-    "domain": "dnp",
-    "whois_server_url": "whois.nic.dnp"
-  },
-  {
     "domain": "do",
     "whois_server_url": "whois.nic.do"
-  },
-  {
-    "domain": "docs",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "doctor",
-    "whois_server_url": "whois.nic.doctor"
-  },
-  {
-    "domain": "dog",
-    "whois_server_url": "whois.nic.dog"
-  },
-  {
-    "domain": "domains",
-    "whois_server_url": "whois.nic.domains"
   },
   {
     "domain": "dot",
@@ -1192,20 +756,12 @@
     "whois_server_url": "whois.nic.download"
   },
   {
-    "domain": "drive",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "dtv",
     "whois_server_url": "whois.nic.dtv"
   },
   {
     "domain": "dubai",
     "whois_server_url": "whois.nic.dubai"
-  },
-  {
-    "domain": "dunlop",
-    "whois_server_url": "whois.nic.dunlop"
   },
   {
     "domain": "durban",
@@ -1228,10 +784,6 @@
     "whois_server_url": "whois.nic.earth"
   },
   {
-    "domain": "eat",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "ec",
     "whois_server_url": "whois.nic.ec"
   },
@@ -1248,44 +800,12 @@
     "whois_server_url": "whois.educause.edu"
   },
   {
-    "domain": "education",
-    "whois_server_url": "whois.nic.education"
-  },
-  {
     "domain": "ee",
     "whois_server_url": "whois.tld.ee"
   },
   {
-    "domain": "email",
-    "whois_server_url": "whois.nic.email"
-  },
-  {
     "domain": "emerck",
     "whois_server_url": "whois.nic.emerck"
-  },
-  {
-    "domain": "energy",
-    "whois_server_url": "whois.nic.energy"
-  },
-  {
-    "domain": "engineer",
-    "whois_server_url": "whois.nic.engineer"
-  },
-  {
-    "domain": "engineering",
-    "whois_server_url": "whois.nic.engineering"
-  },
-  {
-    "domain": "enterprises",
-    "whois_server_url": "whois.nic.enterprises"
-  },
-  {
-    "domain": "epson",
-    "whois_server_url": "whois.nic.epson"
-  },
-  {
-    "domain": "equipment",
-    "whois_server_url": "whois.nic.equipment"
   },
   {
     "domain": "ericsson",
@@ -1300,14 +820,6 @@
     "whois_server_url": "whois.nic.es"
   },
   {
-    "domain": "esq",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "estate",
-    "whois_server_url": "whois.nic.estate"
-  },
-  {
     "domain": "eu",
     "whois_server_url": "whois.eu"
   },
@@ -1320,26 +832,6 @@
     "whois_server_url": "whois.nic.eus"
   },
   {
-    "domain": "events",
-    "whois_server_url": "whois.nic.events"
-  },
-  {
-    "domain": "exchange",
-    "whois_server_url": "whois.nic.exchange"
-  },
-  {
-    "domain": "expert",
-    "whois_server_url": "whois.nic.expert"
-  },
-  {
-    "domain": "exposed",
-    "whois_server_url": "whois.nic.exposed"
-  },
-  {
-    "domain": "express",
-    "whois_server_url": "whois.nic.express"
-  },
-  {
     "domain": "extraspace",
     "whois_server_url": "whois.nic.extraspace"
   },
@@ -1348,40 +840,16 @@
     "whois_server_url": "whois.nic.fage"
   },
   {
-    "domain": "fail",
-    "whois_server_url": "whois.nic.fail"
-  },
-  {
-    "domain": "fairwinds",
-    "whois_server_url": "whois.nic.fairwinds"
-  },
-  {
     "domain": "faith",
     "whois_server_url": "whois.nic.faith"
-  },
-  {
-    "domain": "family",
-    "whois_server_url": "whois.nic.family"
-  },
-  {
-    "domain": "fan",
-    "whois_server_url": "whois.nic.fan"
   },
   {
     "domain": "fans",
     "whois_server_url": "whois.nic.fans"
   },
   {
-    "domain": "farm",
-    "whois_server_url": "whois.nic.farm"
-  },
-  {
     "domain": "fashion",
     "whois_server_url": "whois.nic.fashion"
-  },
-  {
-    "domain": "fast",
-    "whois_server_url": "whois.nic.fast"
   },
   {
     "domain": "fedex",
@@ -1389,7 +857,7 @@
   },
   {
     "domain": "feedback",
-    "whois_server_url": "whois.nic.feedback"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "ferrari",
@@ -1412,32 +880,8 @@
     "whois_server_url": "whois.nic.film"
   },
   {
-    "domain": "final",
-    "whois_server_url": "whois.gtlds.nic.br"
-  },
-  {
-    "domain": "finance",
-    "whois_server_url": "whois.nic.finance"
-  },
-  {
-    "domain": "financial",
-    "whois_server_url": "whois.nic.financial"
-  },
-  {
-    "domain": "fire",
-    "whois_server_url": "whois.nic.fire"
-  },
-  {
-    "domain": "firestone",
-    "whois_server_url": "whois.nic.firestone"
-  },
-  {
     "domain": "firmdale",
     "whois_server_url": "whois.nic.firmdale"
-  },
-  {
-    "domain": "fish",
-    "whois_server_url": "whois.nic.fish"
   },
   {
     "domain": "fishing",
@@ -1448,28 +892,12 @@
     "whois_server_url": "whois.nic.fit"
   },
   {
-    "domain": "fitness",
-    "whois_server_url": "whois.nic.fitness"
-  },
-  {
     "domain": "fj",
     "whois_server_url": "www.whois.fj"
   },
   {
-    "domain": "flights",
-    "whois_server_url": "whois.nic.flights"
-  },
-  {
-    "domain": "florist",
-    "whois_server_url": "whois.nic.florist"
-  },
-  {
     "domain": "flowers",
     "whois_server_url": "whois.nic.flowers"
-  },
-  {
-    "domain": "fly",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "fm",
@@ -1480,28 +908,12 @@
     "whois_server_url": "whois.nic.fo"
   },
   {
-    "domain": "foo",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "food",
-    "whois_server_url": "whois.nic.food"
-  },
-  {
-    "domain": "football",
-    "whois_server_url": "whois.nic.football"
-  },
-  {
-    "domain": "forex",
-    "whois_server_url": "whois.nic.forex"
-  },
-  {
-    "domain": "forsale",
-    "whois_server_url": "whois.nic.forsale"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "forum",
-    "whois_server_url": "whois.nic.forum"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "foundation",
@@ -1516,10 +928,6 @@
     "whois_server_url": "whois.nic.fr"
   },
   {
-    "domain": "free",
-    "whois_server_url": "whois.nic.free"
-  },
-  {
     "domain": "fresenius",
     "whois_server_url": "whois.nic.fresenius"
   },
@@ -1532,36 +940,12 @@
     "whois_server_url": "whois.nic.frogans"
   },
   {
-    "domain": "fujitsu",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
     "domain": "fun",
     "whois_server_url": "whois.nic.fun"
   },
   {
-    "domain": "fund",
-    "whois_server_url": "whois.nic.fund"
-  },
-  {
-    "domain": "furniture",
-    "whois_server_url": "whois.nic.furniture"
-  },
-  {
-    "domain": "futbol",
-    "whois_server_url": "whois.nic.futbol"
-  },
-  {
-    "domain": "fyi",
-    "whois_server_url": "whois.nic.fyi"
-  },
-  {
     "domain": "gal",
     "whois_server_url": "whois.nic.gal"
-  },
-  {
-    "domain": "gallery",
-    "whois_server_url": "whois.nic.gallery"
   },
   {
     "domain": "gallo",
@@ -1576,20 +960,12 @@
     "whois_server_url": "whois.nic.game"
   },
   {
-    "domain": "games",
-    "whois_server_url": "whois.nic.games"
-  },
-  {
     "domain": "garden",
     "whois_server_url": "whois.nic.garden"
   },
   {
     "domain": "gay",
     "whois_server_url": "whois.nic.gay"
-  },
-  {
-    "domain": "gbiz",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "gd",
@@ -1621,15 +997,11 @@
   },
   {
     "domain": "gf",
-    "whois_server_url": "whois.mediaserv.net"
+    "whois_server_url": "whois.nic.gf"
   },
   {
     "domain": "gg",
     "whois_server_url": "whois.gg"
-  },
-  {
-    "domain": "ggee",
-    "whois_server_url": "whois.nic.ggee"
   },
   {
     "domain": "gh",
@@ -1641,11 +1013,7 @@
   },
   {
     "domain": "gift",
-    "whois_server_url": "whois.uniregistry.net"
-  },
-  {
-    "domain": "gifts",
-    "whois_server_url": "whois.nic.gifts"
+    "whois_server_url": "whois.registry.gift"
   },
   {
     "domain": "gives",
@@ -1660,34 +1028,6 @@
     "whois_server_url": "whois.nic.gl"
   },
   {
-    "domain": "glass",
-    "whois_server_url": "whois.nic.glass"
-  },
-  {
-    "domain": "gle",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "global",
-    "whois_server_url": "whois.nic.global"
-  },
-  {
-    "domain": "globo",
-    "whois_server_url": "whois.gtlds.nic.br"
-  },
-  {
-    "domain": "gmail",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "gmbh",
-    "whois_server_url": "whois.nic.gmbh"
-  },
-  {
-    "domain": "gmo",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
     "domain": "gmx",
     "whois_server_url": "whois.nic.gmx"
   },
@@ -1700,44 +1040,16 @@
     "whois_server_url": "whois.nic.godaddy"
   },
   {
-    "domain": "gold",
-    "whois_server_url": "whois.nic.gold"
-  },
-  {
-    "domain": "goldpoint",
-    "whois_server_url": "whois.nic.goldpoint"
-  },
-  {
-    "domain": "golf",
-    "whois_server_url": "whois.nic.golf"
-  },
-  {
-    "domain": "goo",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
     "domain": "goodyear",
     "whois_server_url": "whois.nic.goodyear"
-  },
-  {
-    "domain": "goog",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "google",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "gop",
     "whois_server_url": "whois.nic.gop"
   },
   {
-    "domain": "got",
-    "whois_server_url": "whois.nic.got"
-  },
-  {
     "domain": "gov",
-    "whois_server_url": "whois.dotgov.gov"
+    "whois_server_url": "whois.nic.gov"
   },
   {
     "domain": "gp",
@@ -1748,52 +1060,16 @@
     "whois_server_url": "whois.dominio.gq"
   },
   {
-    "domain": "graphics",
-    "whois_server_url": "whois.nic.graphics"
-  },
-  {
-    "domain": "gratis",
-    "whois_server_url": "whois.nic.gratis"
-  },
-  {
-    "domain": "green",
-    "whois_server_url": "whois.nic.green"
-  },
-  {
-    "domain": "gripe",
-    "whois_server_url": "whois.nic.gripe"
-  },
-  {
     "domain": "grocery",
     "whois_server_url": "whois.nic.grocery"
-  },
-  {
-    "domain": "group",
-    "whois_server_url": "whois.nic.group"
   },
   {
     "domain": "gs",
     "whois_server_url": "whois.nic.gs"
   },
   {
-    "domain": "gucci",
-    "whois_server_url": "whois.nic.gucci"
-  },
-  {
-    "domain": "guge",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "guide",
-    "whois_server_url": "whois.nic.guide"
-  },
-  {
     "domain": "guitars",
     "whois_server_url": "whois.nic.guitars"
-  },
-  {
-    "domain": "guru",
-    "whois_server_url": "whois.nic.guru"
   },
   {
     "domain": "gy",
@@ -1808,14 +1084,6 @@
     "whois_server_url": "whois.nic.hamburg"
   },
   {
-    "domain": "hangout",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "haus",
-    "whois_server_url": "whois.nic.haus"
-  },
-  {
     "domain": "hdfc",
     "whois_server_url": "whois.nic.hdfc"
   },
@@ -1824,20 +1092,8 @@
     "whois_server_url": "whois.nic.hdfcbank"
   },
   {
-    "domain": "healthcare",
-    "whois_server_url": "whois.nic.healthcare"
-  },
-  {
     "domain": "help",
     "whois_server_url": "whois.nic.help"
-  },
-  {
-    "domain": "helsinki",
-    "whois_server_url": "whois.nic.helsinki"
-  },
-  {
-    "domain": "here",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "hermes",
@@ -1848,16 +1104,8 @@
     "whois_server_url": "whois.nic.hiphop"
   },
   {
-    "domain": "hisamitsu",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
-    "domain": "hitachi",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
     "domain": "hiv",
-    "whois_server_url": "whois.nic.hiv"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "hk",
@@ -1876,18 +1124,6 @@
     "whois_server_url": "whois.nic.hn"
   },
   {
-    "domain": "hockey",
-    "whois_server_url": "whois.nic.hockey"
-  },
-  {
-    "domain": "holdings",
-    "whois_server_url": "whois.nic.holdings"
-  },
-  {
-    "domain": "holiday",
-    "whois_server_url": "whois.nic.holiday"
-  },
-  {
     "domain": "homedepot",
     "whois_server_url": "whois.nic.homedepot"
   },
@@ -1896,16 +1132,8 @@
     "whois_server_url": "whois.nic.homes"
   },
   {
-    "domain": "honda",
-    "whois_server_url": "whois.nic.honda"
-  },
-  {
     "domain": "horse",
     "whois_server_url": "whois.nic.horse"
-  },
-  {
-    "domain": "hospital",
-    "whois_server_url": "whois.nic.hospital"
   },
   {
     "domain": "host",
@@ -1916,24 +1144,8 @@
     "whois_server_url": "whois.nic.hosting"
   },
   {
-    "domain": "hot",
-    "whois_server_url": "whois.nic.hot"
-  },
-  {
     "domain": "hotels",
     "whois_server_url": "whois.nic.hotels"
-  },
-  {
-    "domain": "hotmail",
-    "whois_server_url": "whois.nic.hotmail"
-  },
-  {
-    "domain": "house",
-    "whois_server_url": "whois.nic.house"
-  },
-  {
-    "domain": "how",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "hr",
@@ -1950,10 +1162,6 @@
   {
     "domain": "hughes",
     "whois_server_url": "whois.nic.hughes"
-  },
-  {
-    "domain": "hyundai",
-    "whois_server_url": "whois.nic.hyundai"
   },
   {
     "domain": "ibm",
@@ -2000,68 +1208,24 @@
     "whois_server_url": "whois.nic.imamat"
   },
   {
-    "domain": "imdb",
-    "whois_server_url": "whois.nic.imdb"
-  },
-  {
-    "domain": "immo",
-    "whois_server_url": "whois.nic.immo"
-  },
-  {
-    "domain": "immobilien",
-    "whois_server_url": "whois.nic.immobilien"
-  },
-  {
     "domain": "in",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "inc",
     "whois_server_url": "whois.nic.inc"
   },
   {
-    "domain": "industries",
-    "whois_server_url": "whois.nic.industries"
-  },
-  {
-    "domain": "infiniti",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
-    "domain": "info",
-    "whois_server_url": "whois.nic.info"
-  },
-  {
-    "domain": "ing",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "ink",
     "whois_server_url": "whois.nic.ink"
-  },
-  {
-    "domain": "institute",
-    "whois_server_url": "whois.nic.institute"
   },
   {
     "domain": "insurance",
     "whois_server_url": "whois.nic.insurance"
   },
   {
-    "domain": "insure",
-    "whois_server_url": "whois.nic.insure"
-  },
-  {
     "domain": "int",
     "whois_server_url": "whois.iana.org"
-  },
-  {
-    "domain": "international",
-    "whois_server_url": "whois.nic.international"
-  },
-  {
-    "domain": "investments",
-    "whois_server_url": "whois.nic.investments"
   },
   {
     "domain": "io",
@@ -2074,10 +1238,6 @@
   {
     "domain": "ir",
     "whois_server_url": "whois.nic.ir"
-  },
-  {
-    "domain": "irish",
-    "whois_server_url": "whois.nic.irish"
   },
   {
     "domain": "is",
@@ -2112,24 +1272,12 @@
     "whois_server_url": "whois.nic.java"
   },
   {
-    "domain": "jcb",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
     "domain": "je",
     "whois_server_url": "whois.je"
   },
   {
     "domain": "jeep",
     "whois_server_url": "whois.nic.jeep"
-  },
-  {
-    "domain": "jetzt",
-    "whois_server_url": "whois.nic.jetzt"
-  },
-  {
-    "domain": "jewelry",
-    "whois_server_url": "whois.nic.jewelry"
   },
   {
     "domain": "jio",
@@ -2140,40 +1288,20 @@
     "whois_server_url": "whois.nic.jll"
   },
   {
-    "domain": "jobs",
-    "whois_server_url": "whois.nic.jobs"
+    "domain": "jo",
+    "whois_server_url": "whois.nic.net.jo"
   },
   {
     "domain": "joburg",
     "whois_server_url": "whois.nic.joburg"
   },
   {
-    "domain": "jot",
-    "whois_server_url": "whois.nic.jot"
-  },
-  {
-    "domain": "joy",
-    "whois_server_url": "whois.nic.joy"
-  },
-  {
     "domain": "jp",
     "whois_server_url": "whois.jprs.jp"
   },
   {
-    "domain": "juegos",
-    "whois_server_url": "whois.uniregistry.net"
-  },
-  {
-    "domain": "juniper",
-    "whois_server_url": "whois.nic.juniper"
-  },
-  {
-    "domain": "kaufen",
-    "whois_server_url": "whois.nic.kaufen"
-  },
-  {
-    "domain": "kddi",
-    "whois_server_url": "whois.nic.kddi"
+    "domain": "jprs",
+    "whois_server_url": "whois.nic.jprs"
   },
   {
     "domain": "ke",
@@ -2182,10 +1310,6 @@
   {
     "domain": "kerryhotels",
     "whois_server_url": "whois.nic.kerryhotels"
-  },
-  {
-    "domain": "kerrylogistics",
-    "whois_server_url": "whois.nic.kerrylogistics"
   },
   {
     "domain": "kerryproperties",
@@ -2204,24 +1328,8 @@
     "whois_server_url": "whois.nic.ki"
   },
   {
-    "domain": "kia",
-    "whois_server_url": "whois.nic.kia"
-  },
-  {
     "domain": "kids",
     "whois_server_url": "whois.nic.kids"
-  },
-  {
-    "domain": "kim",
-    "whois_server_url": "whois.nic.kim"
-  },
-  {
-    "domain": "kindle",
-    "whois_server_url": "whois.nic.kindle"
-  },
-  {
-    "domain": "kitchen",
-    "whois_server_url": "whois.nic.kitchen"
   },
   {
     "domain": "kiwi",
@@ -2234,10 +1342,6 @@
   {
     "domain": "koeln",
     "whois_server_url": "whois.ryce-rsp.com"
-  },
-  {
-    "domain": "komatsu",
-    "whois_server_url": "whois.nic.komatsu"
   },
   {
     "domain": "kosher",
@@ -2260,10 +1364,6 @@
     "whois_server_url": "whois.kyregistry.ky"
   },
   {
-    "domain": "kyoto",
-    "whois_server_url": "whois.nic.kyoto"
-  },
-  {
     "domain": "kz",
     "whois_server_url": "whois.nic.kz"
   },
@@ -2282,14 +1382,6 @@
   {
     "domain": "lamer",
     "whois_server_url": "whois.nic.lamer"
-  },
-  {
-    "domain": "lancaster",
-    "whois_server_url": "whois.nic.lancaster"
-  },
-  {
-    "domain": "land",
-    "whois_server_url": "whois.nic.land"
   },
   {
     "domain": "landrover",
@@ -2316,20 +1408,12 @@
     "whois_server_url": "whois.nic.law"
   },
   {
-    "domain": "lawyer",
-    "whois_server_url": "whois.nic.lawyer"
-  },
-  {
     "domain": "lb",
     "whois_server_url": "whois.lbdr.org.lb"
   },
   {
     "domain": "lds",
     "whois_server_url": "whois.nic.lds"
-  },
-  {
-    "domain": "lease",
-    "whois_server_url": "whois.nic.lease"
   },
   {
     "domain": "leclerc",
@@ -2340,20 +1424,8 @@
     "whois_server_url": "whois.nic.lefrak"
   },
   {
-    "domain": "legal",
-    "whois_server_url": "whois.nic.legal"
-  },
-  {
     "domain": "lego",
     "whois_server_url": "whois.nic.lego"
-  },
-  {
-    "domain": "lexus",
-    "whois_server_url": "whois.nic.lexus"
-  },
-  {
-    "domain": "lgbt",
-    "whois_server_url": "whois.nic.lgbt"
   },
   {
     "domain": "li",
@@ -2364,52 +1436,20 @@
     "whois_server_url": "whois.nic.lidl"
   },
   {
-    "domain": "life",
-    "whois_server_url": "whois.nic.life"
-  },
-  {
     "domain": "lifeinsurance",
     "whois_server_url": "whois.nic.lifeinsurance"
   },
   {
     "domain": "lifestyle",
-    "whois_server_url": "whois.nic.lifestyle"
-  },
-  {
-    "domain": "lighting",
-    "whois_server_url": "whois.nic.lighting"
-  },
-  {
-    "domain": "like",
-    "whois_server_url": "whois.nic.like"
-  },
-  {
-    "domain": "limited",
-    "whois_server_url": "whois.nic.limited"
-  },
-  {
-    "domain": "limo",
-    "whois_server_url": "whois.nic.limo"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "link",
     "whois_server_url": "whois.uniregistry.net"
   },
   {
-    "domain": "lipsy",
-    "whois_server_url": "whois.nic.lipsy"
-  },
-  {
-    "domain": "live",
-    "whois_server_url": "whois.nic.live"
-  },
-  {
     "domain": "living",
-    "whois_server_url": "whois.nic.living"
-  },
-  {
-    "domain": "llc",
-    "whois_server_url": "whois.nic.llc"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "llp",
@@ -2420,16 +1460,8 @@
     "whois_server_url": "whois.nic.loan"
   },
   {
-    "domain": "loans",
-    "whois_server_url": "whois.nic.loans"
-  },
-  {
     "domain": "locker",
     "whois_server_url": "whois.nic.locker"
-  },
-  {
-    "domain": "locus",
-    "whois_server_url": "whois.nic.locus"
   },
   {
     "domain": "lol",
@@ -2438,14 +1470,6 @@
   {
     "domain": "london",
     "whois_server_url": "whois.nic.london"
-  },
-  {
-    "domain": "lotte",
-    "whois_server_url": "whois.nic.lotte"
-  },
-  {
-    "domain": "lotto",
-    "whois_server_url": "whois.nic.lotto"
   },
   {
     "domain": "love",
@@ -2466,10 +1490,6 @@
   {
     "domain": "lt",
     "whois_server_url": "whois.domreg.lt"
-  },
-  {
-    "domain": "ltd",
-    "whois_server_url": "whois.nic.ltd"
   },
   {
     "domain": "ltda",
@@ -2512,10 +1532,6 @@
     "whois_server_url": "whois.nic.maif"
   },
   {
-    "domain": "maison",
-    "whois_server_url": "whois.nic.maison"
-  },
-  {
     "domain": "makeup",
     "whois_server_url": "whois.nic.makeup"
   },
@@ -2524,36 +1540,16 @@
     "whois_server_url": "whois.nic.man"
   },
   {
-    "domain": "management",
-    "whois_server_url": "whois.nic.management"
-  },
-  {
     "domain": "mango",
     "whois_server_url": "whois.nic.mango"
-  },
-  {
-    "domain": "map",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "market",
-    "whois_server_url": "whois.nic.market"
-  },
-  {
-    "domain": "marketing",
-    "whois_server_url": "whois.nic.marketing"
-  },
-  {
-    "domain": "markets",
-    "whois_server_url": "whois.nic.markets"
   },
   {
     "domain": "marriott",
     "whois_server_url": "whois.nic.marriott"
   },
   {
-    "domain": "mba",
-    "whois_server_url": "whois.nic.mba"
+    "domain": "mc",
+    "whois_server_url": "whois.nic.mc"
   },
   {
     "domain": "mckinsey",
@@ -2568,28 +1564,8 @@
     "whois_server_url": "whois.nic.me"
   },
   {
-    "domain": "med",
-    "whois_server_url": "whois.nic.med"
-  },
-  {
-    "domain": "media",
-    "whois_server_url": "whois.nic.media"
-  },
-  {
-    "domain": "meet",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "melbourne",
     "whois_server_url": "whois.nic.melbourne"
-  },
-  {
-    "domain": "meme",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "memorial",
-    "whois_server_url": "whois.nic.memorial"
   },
   {
     "domain": "men",
@@ -2598,6 +1574,10 @@
   {
     "domain": "menu",
     "whois_server_url": "whois.nic.menu"
+  },
+  {
+    "domain": "merck",
+    "whois_server_url": "whois.nic.merck"
   },
   {
     "domain": "merckmsd",
@@ -2612,20 +1592,12 @@
     "whois_server_url": "whois.nic.miami"
   },
   {
-    "domain": "microsoft",
-    "whois_server_url": "whois.nic.microsoft"
-  },
-  {
     "domain": "mini",
     "whois_server_url": "whois.nic.mini"
   },
   {
     "domain": "mit",
     "whois_server_url": "whois.nic.mit"
-  },
-  {
-    "domain": "mitsubishi",
-    "whois_server_url": "whois.nic.gmo"
   },
   {
     "domain": "mk",
@@ -2656,24 +1628,12 @@
     "whois_server_url": "whois.monic.mo"
   },
   {
-    "domain": "mobi",
-    "whois_server_url": "whois.nic.mobi"
-  },
-  {
     "domain": "mobile",
     "whois_server_url": "whois.nic.mobile"
   },
   {
-    "domain": "moda",
-    "whois_server_url": "whois.nic.moda"
-  },
-  {
     "domain": "moe",
     "whois_server_url": "whois.nic.moe"
-  },
-  {
-    "domain": "moi",
-    "whois_server_url": "whois.nic.moi"
   },
   {
     "domain": "mom",
@@ -2684,20 +1644,12 @@
     "whois_server_url": "whois.nic.monash"
   },
   {
-    "domain": "money",
-    "whois_server_url": "whois.nic.money"
-  },
-  {
     "domain": "monster",
     "whois_server_url": "whois.nic.monster"
   },
   {
     "domain": "mormon",
     "whois_server_url": "whois.nic.mormon"
-  },
-  {
-    "domain": "mortgage",
-    "whois_server_url": "whois.nic.mortgage"
   },
   {
     "domain": "moscow",
@@ -2712,16 +1664,8 @@
     "whois_server_url": "whois.nic.motorcycles"
   },
   {
-    "domain": "mov",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "movie",
-    "whois_server_url": "whois.nic.movie"
-  },
-  {
     "domain": "mq",
-    "whois_server_url": "whois.mediaserv.net"
+    "whois_server_url": "whois.nic.mq"
   },
   {
     "domain": "mr",
@@ -2736,16 +1680,12 @@
     "whois_server_url": "whois.nic.msd"
   },
   {
-    "domain": "mtn",
-    "whois_server_url": "whois.nic.mtn"
-  },
-  {
     "domain": "mtr",
     "whois_server_url": "whois.nic.mtr"
   },
   {
     "domain": "mu",
-    "whois_server_url": "whois.nic.mu"
+    "whois_server_url": "whois.tld.mu"
   },
   {
     "domain": "museum",
@@ -2753,7 +1693,7 @@
   },
   {
     "domain": "music",
-    "whois_server_url": "whois.nic.music"
+    "whois_server_url": "whois.registryservices.music"
   },
   {
     "domain": "mw",
@@ -2776,24 +1716,12 @@
     "whois_server_url": "whois.nic.nab"
   },
   {
-    "domain": "nagoya",
-    "whois_server_url": "whois.nic.nagoya"
-  },
-  {
     "domain": "name",
     "whois_server_url": "whois.nic.name"
   },
   {
-    "domain": "navy",
-    "whois_server_url": "whois.nic.navy"
-  },
-  {
     "domain": "nc",
     "whois_server_url": "whois.nc"
-  },
-  {
-    "domain": "nec",
-    "whois_server_url": "whois.nic.nec"
   },
   {
     "domain": "net",
@@ -2804,28 +1732,12 @@
     "whois_server_url": "whois.nic.netbank"
   },
   {
-    "domain": "network",
-    "whois_server_url": "whois.nic.network"
-  },
-  {
-    "domain": "new",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "news",
-    "whois_server_url": "whois.nic.news"
-  },
-  {
     "domain": "next",
     "whois_server_url": "whois.nic.next"
   },
   {
     "domain": "nextdirect",
     "whois_server_url": "whois.nic.nextdirect"
-  },
-  {
-    "domain": "nexus",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "nf",
@@ -2840,24 +1752,8 @@
     "whois_server_url": "whois.nic.ngo"
   },
   {
-    "domain": "nhk",
-    "whois_server_url": "whois.nic.nhk"
-  },
-  {
-    "domain": "nico",
-    "whois_server_url": "whois.nic.nico"
-  },
-  {
     "domain": "nikon",
     "whois_server_url": "whois.nic.nikon"
-  },
-  {
-    "domain": "ninja",
-    "whois_server_url": "whois.nic.ninja"
-  },
-  {
-    "domain": "nissan",
-    "whois_server_url": "whois.nic.gmo"
   },
   {
     "domain": "nissay",
@@ -2880,14 +1776,6 @@
     "whois_server_url": "whois.nic.norton"
   },
   {
-    "domain": "now",
-    "whois_server_url": "whois.nic.now"
-  },
-  {
-    "domain": "nowruz",
-    "whois_server_url": "whois.nic.nowruz"
-  },
-  {
     "domain": "nowtv",
     "whois_server_url": "whois.nic.nowtv"
   },
@@ -2898,6 +1786,10 @@
   {
     "domain": "nrw",
     "whois_server_url": "whois.nic.nrw"
+  },
+  {
+    "domain": "ntt",
+    "whois_server_url": "whois.nic.ntt"
   },
   {
     "domain": "nu",
@@ -2920,14 +1812,6 @@
     "whois_server_url": "whois.nic.observer"
   },
   {
-    "domain": "office",
-    "whois_server_url": "whois.nic.office"
-  },
-  {
-    "domain": "okinawa",
-    "whois_server_url": "whois.nic.okinawa"
-  },
-  {
     "domain": "olayan",
     "whois_server_url": "whois.nic.olayan"
   },
@@ -2944,20 +1828,12 @@
     "whois_server_url": "whois.registry.om"
   },
   {
-    "domain": "omega",
-    "whois_server_url": "whois.nic.omega"
-  },
-  {
     "domain": "one",
     "whois_server_url": "whois.nic.one"
   },
   {
     "domain": "ong",
     "whois_server_url": "whois.nic.ong"
-  },
-  {
-    "domain": "onl",
-    "whois_server_url": "whois.nic.onl"
   },
   {
     "domain": "online",
@@ -2984,20 +1860,12 @@
     "whois_server_url": "whois.publicinterestregistry.org"
   },
   {
-    "domain": "organic",
-    "whois_server_url": "whois.nic.organic"
-  },
-  {
     "domain": "origins",
     "whois_server_url": "whois.nic.origins"
   },
   {
     "domain": "osaka",
     "whois_server_url": "whois.nic.osaka"
-  },
-  {
-    "domain": "otsuka",
-    "whois_server_url": "whois.nic.otsuka"
   },
   {
     "domain": "ott",
@@ -3008,36 +1876,12 @@
     "whois_server_url": "whois.nic.ovh"
   },
   {
-    "domain": "page",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "panasonic",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
     "domain": "paris",
     "whois_server_url": "whois.nic.paris"
   },
   {
-    "domain": "pars",
-    "whois_server_url": "whois.nic.pars"
-  },
-  {
-    "domain": "partners",
-    "whois_server_url": "whois.nic.partners"
-  },
-  {
-    "domain": "parts",
-    "whois_server_url": "whois.nic.parts"
-  },
-  {
     "domain": "party",
     "whois_server_url": "whois.nic.party"
-  },
-  {
-    "domain": "pay",
-    "whois_server_url": "whois.nic.pay"
   },
   {
     "domain": "pccw",
@@ -3048,20 +1892,12 @@
     "whois_server_url": "kero.yachay.pe"
   },
   {
-    "domain": "pet",
-    "whois_server_url": "whois.nic.pet"
-  },
-  {
     "domain": "pf",
     "whois_server_url": "whois.registry.pf"
   },
   {
-    "domain": "pharmacy",
-    "whois_server_url": "whois.nic.pharmacy"
-  },
-  {
-    "domain": "phd",
-    "whois_server_url": "whois.nic.google"
+    "domain": "pg",
+    "whois_server_url": "whois.nic.pg"
   },
   {
     "domain": "philips",
@@ -3076,14 +1912,6 @@
     "whois_server_url": "whois.nic.photo"
   },
   {
-    "domain": "photography",
-    "whois_server_url": "whois.nic.photography"
-  },
-  {
-    "domain": "photos",
-    "whois_server_url": "whois.nic.photos"
-  },
-  {
     "domain": "physio",
     "whois_server_url": "whois.nic.physio"
   },
@@ -3096,32 +1924,12 @@
     "whois_server_url": "whois.nic.pictet"
   },
   {
-    "domain": "pictures",
-    "whois_server_url": "whois.nic.pictures"
-  },
-  {
     "domain": "pid",
-    "whois_server_url": "whois.nic.pid"
-  },
-  {
-    "domain": "pin",
-    "whois_server_url": "whois.nic.pin"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "ping",
     "whois_server_url": "whois.nic.ping"
-  },
-  {
-    "domain": "pink",
-    "whois_server_url": "whois.nic.pink"
-  },
-  {
-    "domain": "pioneer",
-    "whois_server_url": "whois.nic.pioneer"
-  },
-  {
-    "domain": "pizza",
-    "whois_server_url": "whois.nic.pizza"
   },
   {
     "domain": "pk",
@@ -3130,26 +1938,6 @@
   {
     "domain": "pl",
     "whois_server_url": "whois.dns.pl"
-  },
-  {
-    "domain": "place",
-    "whois_server_url": "whois.nic.place"
-  },
-  {
-    "domain": "play",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "playstation",
-    "whois_server_url": "whois.nic.playstation"
-  },
-  {
-    "domain": "plumbing",
-    "whois_server_url": "whois.nic.plumbing"
-  },
-  {
-    "domain": "plus",
-    "whois_server_url": "whois.nic.plus"
   },
   {
     "domain": "pm",
@@ -3164,10 +1952,6 @@
     "whois_server_url": "whois.nic.pohl"
   },
   {
-    "domain": "poker",
-    "whois_server_url": "whois.nic.poker"
-  },
-  {
     "domain": "politie",
     "whois_server_url": "whois.nic.politie"
   },
@@ -3177,51 +1961,23 @@
   },
   {
     "domain": "post",
-    "whois_server_url": "whois.dotpostregistry.net"
+    "whois_server_url": "whois.nic.post"
   },
   {
     "domain": "pr",
-    "whois_server_url": "whois.afilias-srs.net"
+    "whois_server_url": "whois.identitydigital.services"
   },
   {
     "domain": "press",
     "whois_server_url": "whois.nic.press"
   },
   {
-    "domain": "prime",
-    "whois_server_url": "whois.nic.prime"
-  },
-  {
-    "domain": "pro",
-    "whois_server_url": "whois.nic.pro"
-  },
-  {
-    "domain": "prod",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "productions",
-    "whois_server_url": "whois.nic.productions"
-  },
-  {
-    "domain": "prof",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "progressive",
     "whois_server_url": "whois.nic.progressive"
   },
   {
-    "domain": "promo",
-    "whois_server_url": "whois.nic.promo"
-  },
-  {
-    "domain": "properties",
-    "whois_server_url": "whois.nic.properties"
-  },
-  {
     "domain": "property",
-    "whois_server_url": "whois.nic.property"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "protection",
@@ -3230,10 +1986,6 @@
   {
     "domain": "pt",
     "whois_server_url": "whois.dns.pt"
-  },
-  {
-    "domain": "pub",
-    "whois_server_url": "whois.nic.pub"
   },
   {
     "domain": "pw",
@@ -3272,48 +2024,12 @@
     "whois_server_url": "whois.nic.re"
   },
   {
-    "domain": "read",
-    "whois_server_url": "whois.nic.read"
-  },
-  {
-    "domain": "realestate",
-    "whois_server_url": "whois.nic.realestate"
-  },
-  {
-    "domain": "realtor",
-    "whois_server_url": "whois.nic.realtor"
-  },
-  {
     "domain": "realty",
     "whois_server_url": "whois.nic.realty"
   },
   {
-    "domain": "recipes",
-    "whois_server_url": "whois.nic.recipes"
-  },
-  {
-    "domain": "red",
-    "whois_server_url": "whois.nic.red"
-  },
-  {
-    "domain": "redstone",
-    "whois_server_url": "whois.nic.redstone"
-  },
-  {
     "domain": "redumbrella",
     "whois_server_url": "whois.nic.redumbrella"
-  },
-  {
-    "domain": "rehab",
-    "whois_server_url": "whois.nic.rehab"
-  },
-  {
-    "domain": "reise",
-    "whois_server_url": "whois.nic.reise"
-  },
-  {
-    "domain": "reisen",
-    "whois_server_url": "whois.nic.reisen"
   },
   {
     "domain": "reit",
@@ -3332,36 +2048,12 @@
     "whois_server_url": "whois.nic.rent"
   },
   {
-    "domain": "rentals",
-    "whois_server_url": "whois.nic.rentals"
-  },
-  {
-    "domain": "repair",
-    "whois_server_url": "whois.nic.repair"
-  },
-  {
-    "domain": "report",
-    "whois_server_url": "whois.nic.report"
-  },
-  {
-    "domain": "republican",
-    "whois_server_url": "whois.nic.republican"
-  },
-  {
     "domain": "rest",
     "whois_server_url": "whois.nic.rest"
   },
   {
-    "domain": "restaurant",
-    "whois_server_url": "whois.nic.restaurant"
-  },
-  {
     "domain": "review",
     "whois_server_url": "whois.nic.review"
-  },
-  {
-    "domain": "reviews",
-    "whois_server_url": "whois.nic.reviews"
   },
   {
     "domain": "rexroth",
@@ -3376,28 +2068,12 @@
     "whois_server_url": "whois.nic.richardli"
   },
   {
-    "domain": "ricoh",
-    "whois_server_url": "whois.nic.ricoh"
-  },
-  {
     "domain": "ril",
     "whois_server_url": "whois.nic.ril"
   },
   {
-    "domain": "rio",
-    "whois_server_url": "whois.gtlds.nic.br"
-  },
-  {
-    "domain": "rip",
-    "whois_server_url": "whois.nic.rip"
-  },
-  {
     "domain": "ro",
     "whois_server_url": "whois.rotld.ro"
-  },
-  {
-    "domain": "rocks",
-    "whois_server_url": "whois.nic.rocks"
   },
   {
     "domain": "rodeo",
@@ -3408,16 +2084,8 @@
     "whois_server_url": "whois.nic.rogers"
   },
   {
-    "domain": "room",
-    "whois_server_url": "whois.nic.room"
-  },
-  {
     "domain": "rs",
     "whois_server_url": "whois.rnids.rs"
-  },
-  {
-    "domain": "rsvp",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "ru",
@@ -3432,20 +2100,12 @@
     "whois_server_url": "whois.nic.ruhr"
   },
   {
-    "domain": "run",
-    "whois_server_url": "whois.nic.run"
-  },
-  {
     "domain": "rw",
     "whois_server_url": "whois.ricta.org.rw"
   },
   {
     "domain": "rwe",
     "whois_server_url": "whois.nic.rwe"
-  },
-  {
-    "domain": "ryukyu",
-    "whois_server_url": "whois.nic.ryukyu"
   },
   {
     "domain": "sa",
@@ -3456,20 +2116,8 @@
     "whois_server_url": "whois.nic.saarland"
   },
   {
-    "domain": "safe",
-    "whois_server_url": "whois.nic.safe"
-  },
-  {
-    "domain": "safety",
-    "whois_server_url": "whois.nic.safety"
-  },
-  {
-    "domain": "sale",
-    "whois_server_url": "whois.nic.sale"
-  },
-  {
-    "domain": "salon",
-    "whois_server_url": "whois.nic.salon"
+    "domain": "sakura",
+    "whois_server_url": "whois.nic.sakura"
   },
   {
     "domain": "samsclub",
@@ -3494,14 +2142,6 @@
   {
     "domain": "sap",
     "whois_server_url": "whois.nic.sap"
-  },
-  {
-    "domain": "sarl",
-    "whois_server_url": "whois.nic.sarl"
-  },
-  {
-    "domain": "save",
-    "whois_server_url": "whois.nic.save"
   },
   {
     "domain": "saxo",
@@ -3540,14 +2180,6 @@
     "whois_server_url": "whois.nic.scholarships"
   },
   {
-    "domain": "school",
-    "whois_server_url": "whois.nic.school"
-  },
-  {
-    "domain": "schule",
-    "whois_server_url": "whois.nic.schule"
-  },
-  {
     "domain": "schwarz",
     "whois_server_url": "whois.nic.schwarz"
   },
@@ -3568,16 +2200,8 @@
     "whois_server_url": "whois.iis.se"
   },
   {
-    "domain": "search",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "seat",
     "whois_server_url": "whois.nic.seat"
-  },
-  {
-    "domain": "secure",
-    "whois_server_url": "whois.nic.secure"
   },
   {
     "domain": "security",
@@ -3596,10 +2220,6 @@
     "whois_server_url": "whois.nic.rwe"
   },
   {
-    "domain": "services",
-    "whois_server_url": "whois.nic.services"
-  },
-  {
     "domain": "seven",
     "whois_server_url": "whois.nic.seven"
   },
@@ -3613,7 +2233,7 @@
   },
   {
     "domain": "sexy",
-    "whois_server_url": "whois.nic.sexy"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "sfr",
@@ -3632,56 +2252,16 @@
     "whois_server_url": "whois.nic.shangrila"
   },
   {
-    "domain": "sharp",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
-    "domain": "shell",
-    "whois_server_url": "whois.nic.shell"
-  },
-  {
-    "domain": "shia",
-    "whois_server_url": "whois.nic.shia"
-  },
-  {
-    "domain": "shiksha",
-    "whois_server_url": "whois.nic.shiksha"
-  },
-  {
-    "domain": "shoes",
-    "whois_server_url": "whois.nic.shoes"
-  },
-  {
-    "domain": "shop",
-    "whois_server_url": "whois.nic.shop"
-  },
-  {
-    "domain": "shopping",
-    "whois_server_url": "whois.nic.shopping"
-  },
-  {
     "domain": "shouji",
     "whois_server_url": "whois.teleinfo.cn"
-  },
-  {
-    "domain": "show",
-    "whois_server_url": "whois.nic.show"
   },
   {
     "domain": "si",
     "whois_server_url": "whois.register.si"
   },
   {
-    "domain": "silk",
-    "whois_server_url": "whois.nic.silk"
-  },
-  {
     "domain": "sina",
     "whois_server_url": "whois.nic.sina"
-  },
-  {
-    "domain": "singles",
-    "whois_server_url": "whois.nic.singles"
   },
   {
     "domain": "site",
@@ -3692,20 +2272,8 @@
     "whois_server_url": "whois.sk-nic.sk"
   },
   {
-    "domain": "ski",
-    "whois_server_url": "whois.nic.ski"
-  },
-  {
     "domain": "skin",
     "whois_server_url": "whois.nic.skin"
-  },
-  {
-    "domain": "sky",
-    "whois_server_url": "whois.nic.sky"
-  },
-  {
-    "domain": "skype",
-    "whois_server_url": "whois.nic.skype"
   },
   {
     "domain": "sling",
@@ -3720,10 +2288,6 @@
     "whois_server_url": "whois.nic.smart"
   },
   {
-    "domain": "smile",
-    "whois_server_url": "whois.nic.smile"
-  },
-  {
     "domain": "sn",
     "whois_server_url": "whois.nic.sn"
   },
@@ -3736,36 +2300,8 @@
     "whois_server_url": "whois.nic.so"
   },
   {
-    "domain": "soccer",
-    "whois_server_url": "whois.nic.soccer"
-  },
-  {
-    "domain": "social",
-    "whois_server_url": "whois.nic.social"
-  },
-  {
-    "domain": "softbank",
-    "whois_server_url": "whois.nic.softbank"
-  },
-  {
-    "domain": "software",
-    "whois_server_url": "whois.nic.software"
-  },
-  {
-    "domain": "solar",
-    "whois_server_url": "whois.nic.solar"
-  },
-  {
-    "domain": "solutions",
-    "whois_server_url": "whois.nic.solutions"
-  },
-  {
-    "domain": "sony",
-    "whois_server_url": "whois.nic.sony"
-  },
-  {
-    "domain": "soy",
-    "whois_server_url": "whois.nic.google"
+    "domain": "song",
+    "whois_server_url": "whois.nic.song"
   },
   {
     "domain": "spa",
@@ -3780,8 +2316,8 @@
     "whois_server_url": "whois.nic.sport"
   },
   {
-    "domain": "spot",
-    "whois_server_url": "whois.nic.spot"
+    "domain": "sr",
+    "whois_server_url": "whois.sr"
   },
   {
     "domain": "srl",
@@ -3832,16 +2368,8 @@
     "whois_server_url": "whois.nic.stream"
   },
   {
-    "domain": "studio",
-    "whois_server_url": "whois.nic.studio"
-  },
-  {
     "domain": "study",
     "whois_server_url": "whois.nic.study"
-  },
-  {
-    "domain": "style",
-    "whois_server_url": "whois.nic.style"
   },
   {
     "domain": "su",
@@ -3852,32 +2380,8 @@
     "whois_server_url": "whois.nic.sucks"
   },
   {
-    "domain": "supplies",
-    "whois_server_url": "whois.nic.supplies"
-  },
-  {
-    "domain": "supply",
-    "whois_server_url": "whois.nic.supply"
-  },
-  {
-    "domain": "support",
-    "whois_server_url": "whois.nic.support"
-  },
-  {
     "domain": "surf",
     "whois_server_url": "whois.nic.surf"
-  },
-  {
-    "domain": "surgery",
-    "whois_server_url": "whois.nic.surgery"
-  },
-  {
-    "domain": "suzuki",
-    "whois_server_url": "whois.nic.suzuki"
-  },
-  {
-    "domain": "swatch",
-    "whois_server_url": "whois.nic.swatch"
   },
   {
     "domain": "swiss",
@@ -3896,20 +2400,12 @@
     "whois_server_url": "whois.nic.sydney"
   },
   {
-    "domain": "systems",
-    "whois_server_url": "whois.nic.systems"
-  },
-  {
     "domain": "tab",
     "whois_server_url": "whois.nic.tab"
   },
   {
     "domain": "taipei",
     "whois_server_url": "whois.nic.taipei"
-  },
-  {
-    "domain": "talk",
-    "whois_server_url": "whois.nic.talk"
   },
   {
     "domain": "taobao",
@@ -3928,20 +2424,8 @@
     "whois_server_url": "whois.nic.tattoo"
   },
   {
-    "domain": "tax",
-    "whois_server_url": "whois.nic.tax"
-  },
-  {
-    "domain": "taxi",
-    "whois_server_url": "whois.nic.taxi"
-  },
-  {
     "domain": "tc",
     "whois_server_url": "whois.nic.tc"
-  },
-  {
-    "domain": "tci",
-    "whois_server_url": "whois.nic.tci"
   },
   {
     "domain": "td",
@@ -3952,16 +2436,8 @@
     "whois_server_url": "whois.nic.tdk"
   },
   {
-    "domain": "team",
-    "whois_server_url": "whois.nic.team"
-  },
-  {
     "domain": "tech",
     "whois_server_url": "whois.nic.tech"
-  },
-  {
-    "domain": "technology",
-    "whois_server_url": "whois.nic.technology"
   },
   {
     "domain": "tel",
@@ -3970,10 +2446,6 @@
   {
     "domain": "temasek",
     "whois_server_url": "whois.nic.temasek"
-  },
-  {
-    "domain": "tennis",
-    "whois_server_url": "whois.nic.tennis"
   },
   {
     "domain": "teva",
@@ -3996,10 +2468,6 @@
     "whois_server_url": "whois.nic.thd"
   },
   {
-    "domain": "theater",
-    "whois_server_url": "whois.nic.theater"
-  },
-  {
     "domain": "theatre",
     "whois_server_url": "whois.nic.theatre"
   },
@@ -4010,18 +2478,6 @@
   {
     "domain": "tickets",
     "whois_server_url": "whois.nic.tickets"
-  },
-  {
-    "domain": "tienda",
-    "whois_server_url": "whois.nic.tienda"
-  },
-  {
-    "domain": "tips",
-    "whois_server_url": "whois.nic.tips"
-  },
-  {
-    "domain": "tires",
-    "whois_server_url": "whois.nic.tires"
   },
   {
     "domain": "tirol",
@@ -4049,51 +2505,15 @@
   },
   {
     "domain": "to",
-    "whois_server_url": "whois.tonic.to"
-  },
-  {
-    "domain": "today",
-    "whois_server_url": "whois.nic.today"
-  },
-  {
-    "domain": "tokyo",
-    "whois_server_url": "whois.nic.tokyo"
-  },
-  {
-    "domain": "tools",
-    "whois_server_url": "whois.nic.tools"
+    "whois_server_url": "whois.tonicregistry.to"
   },
   {
     "domain": "top",
     "whois_server_url": "whois.nic.top"
   },
   {
-    "domain": "toray",
-    "whois_server_url": "whois.nic.toray"
-  },
-  {
-    "domain": "toshiba",
-    "whois_server_url": "whois.nic.toshiba"
-  },
-  {
     "domain": "total",
     "whois_server_url": "whois.nic.total"
-  },
-  {
-    "domain": "tours",
-    "whois_server_url": "whois.nic.tours"
-  },
-  {
-    "domain": "town",
-    "whois_server_url": "whois.nic.town"
-  },
-  {
-    "domain": "toyota",
-    "whois_server_url": "whois.nic.toyota"
-  },
-  {
-    "domain": "toys",
-    "whois_server_url": "whois.nic.toys"
   },
   {
     "domain": "tr",
@@ -4102,18 +2522,6 @@
   {
     "domain": "trade",
     "whois_server_url": "whois.nic.trade"
-  },
-  {
-    "domain": "trading",
-    "whois_server_url": "whois.nic.trading"
-  },
-  {
-    "domain": "training",
-    "whois_server_url": "whois.nic.training"
-  },
-  {
-    "domain": "travel",
-    "whois_server_url": "whois.nic.travel"
   },
   {
     "domain": "travelers",
@@ -4125,7 +2533,7 @@
   },
   {
     "domain": "trust",
-    "whois_server_url": "whois.nic.trust"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "trv",
@@ -4138,14 +2546,6 @@
   {
     "domain": "tui",
     "whois_server_url": "whois.nic.tui"
-  },
-  {
-    "domain": "tunes",
-    "whois_server_url": "whois.nic.tunes"
-  },
-  {
-    "domain": "tushu",
-    "whois_server_url": "whois.nic.tushu"
   },
   {
     "domain": "tv",
@@ -4180,24 +2580,12 @@
     "whois_server_url": "whois.co.ug"
   },
   {
-    "domain": "uk",
-    "whois_server_url": "whois.nic.uk"
-  },
-  {
     "domain": "unicom",
     "whois_server_url": "whois.nic.unicom"
   },
   {
-    "domain": "university",
-    "whois_server_url": "whois.nic.university"
-  },
-  {
     "domain": "uno",
     "whois_server_url": "whois.nic.uno"
-  },
-  {
-    "domain": "uol",
-    "whois_server_url": "whois.gtlds.nic.br"
   },
   {
     "domain": "ups",
@@ -4216,12 +2604,8 @@
     "whois_server_url": "whois.cctld.uz"
   },
   {
-    "domain": "vacations",
-    "whois_server_url": "whois.nic.vacations"
-  },
-  {
     "domain": "vana",
-    "whois_server_url": "whois.nic.vana"
+    "whois_server_url": "whois.registry.click"
   },
   {
     "domain": "vanguard",
@@ -4240,20 +2624,8 @@
     "whois_server_url": "whois.nic.vegas"
   },
   {
-    "domain": "ventures",
-    "whois_server_url": "whois.nic.ventures"
-  },
-  {
     "domain": "verisign",
     "whois_server_url": "whois.nic.verisign"
-  },
-  {
-    "domain": "versicherung",
-    "whois_server_url": "whois.nic.versicherung"
-  },
-  {
-    "domain": "vet",
-    "whois_server_url": "whois.nic.vet"
   },
   {
     "domain": "vg",
@@ -4264,14 +2636,6 @@
     "whois_server_url": "virgil.nic.vi"
   },
   {
-    "domain": "viajes",
-    "whois_server_url": "whois.nic.viajes"
-  },
-  {
-    "domain": "video",
-    "whois_server_url": "whois.nic.video"
-  },
-  {
     "domain": "vig",
     "whois_server_url": "whois.nic.vig"
   },
@@ -4280,36 +2644,16 @@
     "whois_server_url": "whois.nic.viking"
   },
   {
-    "domain": "villas",
-    "whois_server_url": "whois.nic.villas"
-  },
-  {
-    "domain": "vin",
-    "whois_server_url": "whois.nic.vin"
-  },
-  {
     "domain": "vip",
     "whois_server_url": "whois.nic.vip"
-  },
-  {
-    "domain": "virgin",
-    "whois_server_url": "whois.nic.virgin"
   },
   {
     "domain": "visa",
     "whois_server_url": "whois.nic.visa"
   },
   {
-    "domain": "vision",
-    "whois_server_url": "whois.nic.vision"
-  },
-  {
     "domain": "viva",
     "whois_server_url": "whois.nic.viva"
-  },
-  {
-    "domain": "vlaanderen",
-    "whois_server_url": "whois.nic.vlaanderen"
   },
   {
     "domain": "vodka",
@@ -4320,28 +2664,12 @@
     "whois_server_url": "whois.nic.volvo"
   },
   {
-    "domain": "vote",
-    "whois_server_url": "whois.nic.vote"
-  },
-  {
     "domain": "voting",
     "whois_server_url": "whois.nic.voting"
   },
   {
-    "domain": "voto",
-    "whois_server_url": "whois.nic.voto"
-  },
-  {
-    "domain": "voyage",
-    "whois_server_url": "whois.nic.voyage"
-  },
-  {
     "domain": "vu",
     "whois_server_url": "whois.dnrs.vu"
-  },
-  {
-    "domain": "wales",
-    "whois_server_url": "whois.nic.wales"
   },
   {
     "domain": "walmart",
@@ -4353,19 +2681,7 @@
   },
   {
     "domain": "wang",
-    "whois_server_url": "whois.gtld.knet.cn"
-  },
-  {
-    "domain": "wanggou",
-    "whois_server_url": "whois.nic.wanggou"
-  },
-  {
-    "domain": "watch",
-    "whois_server_url": "whois.nic.watch"
-  },
-  {
-    "domain": "watches",
-    "whois_server_url": "whois.nic.watches"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "webcam",
@@ -4378,10 +2694,6 @@
   {
     "domain": "website",
     "whois_server_url": "whois.nic.website"
-  },
-  {
-    "domain": "wed",
-    "whois_server_url": "whois.nic.wed"
   },
   {
     "domain": "wedding",
@@ -4416,20 +2728,8 @@
     "whois_server_url": "whois.nic.win"
   },
   {
-    "domain": "windows",
-    "whois_server_url": "whois.nic.windows"
-  },
-  {
-    "domain": "wine",
-    "whois_server_url": "whois.nic.wine"
-  },
-  {
     "domain": "wme",
     "whois_server_url": "whois.nic.wme"
-  },
-  {
-    "domain": "wolterskluwer",
-    "whois_server_url": "whois.nic.wolterskluwer"
   },
   {
     "domain": "woodside",
@@ -4440,18 +2740,6 @@
     "whois_server_url": "whois.nic.work"
   },
   {
-    "domain": "works",
-    "whois_server_url": "whois.nic.works"
-  },
-  {
-    "domain": "world",
-    "whois_server_url": "whois.nic.world"
-  },
-  {
-    "domain": "wow",
-    "whois_server_url": "whois.nic.wow"
-  },
-  {
     "domain": "ws",
     "whois_server_url": "whois.website.ws"
   },
@@ -4460,20 +2748,8 @@
     "whois_server_url": "whois.nic.wtc"
   },
   {
-    "domain": "wtf",
-    "whois_server_url": "whois.nic.wtf"
-  },
-  {
-    "domain": "xbox",
-    "whois_server_url": "whois.nic.xbox"
-  },
-  {
     "domain": "xerox",
     "whois_server_url": "whois.nic.xerox"
-  },
-  {
-    "domain": "xihuan",
-    "whois_server_url": "whois.teleinfo.cn"
   },
   {
     "domain": "xin",
@@ -4484,20 +2760,24 @@
     "whois_server_url": "whois.nic.xn--11b4c3d"
   },
   {
+    "domain": "xn--1ck2e1b",
+    "whois_server_url": "whois.nic.xn--1ck2e1b"
+  },
+  {
     "domain": "xn--1qqw23a",
     "whois_server_url": "whois.ngtld.cn"
   },
   {
     "domain": "xn--2scrj9c",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--30rr7y",
-    "whois_server_url": "whois.gtld.knet.cn"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "xn--3bst00m",
-    "whois_server_url": "whois.gtld.knet.cn"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "xn--3ds443g",
@@ -4509,7 +2789,7 @@
   },
   {
     "domain": "xn--3hcrj9c",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--3pxu8k",
@@ -4521,15 +2801,15 @@
   },
   {
     "domain": "xn--45br5cyl",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--45brj9c",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--45q11c",
-    "whois_server_url": "whois.gtld.knet.cn"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "xn--4dbrk0ce",
@@ -4541,7 +2821,7 @@
   },
   {
     "domain": "xn--55qw42g",
-    "whois_server_url": "whois.conac.cn"
+    "whois_server_url": "whois.nic.xn--55qw42g"
   },
   {
     "domain": "xn--55qx5d",
@@ -4552,16 +2832,8 @@
     "whois_server_url": "whois.nic.xn--5su34j936bgsg"
   },
   {
-    "domain": "xn--5tzm5g",
-    "whois_server_url": "whois.nic.xn--5tzm5g"
-  },
-  {
-    "domain": "xn--6frz82g",
-    "whois_server_url": "whois.nic.xn--6frz82g"
-  },
-  {
     "domain": "xn--6qq986b3xl",
-    "whois_server_url": "whois.gtld.knet.cn"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "xn--80adxhks",
@@ -4605,7 +2877,7 @@
   },
   {
     "domain": "xn--9et52u",
-    "whois_server_url": "whois.gtld.knet.cn"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "xn--9krt00a",
@@ -4616,6 +2888,10 @@
     "whois_server_url": "whois.nic.xn--b4w605ferd"
   },
   {
+    "domain": "xn--bck1b9a5dre4c",
+    "whois_server_url": "whois.nic.xn--bck1b9a5dre4c"
+  },
+  {
     "domain": "xn--c1avg",
     "whois_server_url": "whois.nic.xn--c1avg"
   },
@@ -4624,8 +2900,8 @@
     "whois_server_url": "whois.nic.xn--c2br7g"
   },
   {
-    "domain": "xn--cckwcxetd",
-    "whois_server_url": "whois.nic.xn--cckwcxetd"
+    "domain": "xn--cck2b3b",
+    "whois_server_url": "whois.nic.xn--cck2b3b"
   },
   {
     "domain": "xn--cg4bki",
@@ -4636,12 +2912,8 @@
     "whois_server_url": "whois.ta.sgnic.sg"
   },
   {
-    "domain": "xn--czrs0t",
-    "whois_server_url": "whois.nic.xn--czrs0t"
-  },
-  {
     "domain": "xn--czru2d",
-    "whois_server_url": "whois.gtld.knet.cn"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "xn--d1acj3b",
@@ -4656,8 +2928,16 @@
     "whois_server_url": "whois.eu"
   },
   {
+    "domain": "xn--eckvdtc9d",
+    "whois_server_url": "whois.nic.xn--eckvdtc9d"
+  },
+  {
     "domain": "xn--efvy88h",
-    "whois_server_url": "whois.nic.xn--efvy88h"
+    "whois_server_url": "whois.gtld.zdns.cn"
+  },
+  {
+    "domain": "xn--fct429k",
+    "whois_server_url": "whois.nic.xn--fct429k"
   },
   {
     "domain": "xn--fhbei",
@@ -4669,51 +2949,55 @@
   },
   {
     "domain": "xn--fiq64b",
-    "whois_server_url": "whois.gtld.knet.cn"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "xn--fiqs8s",
-    "whois_server_url": "cwhois.cnnic.cn"
+    "whois_server_url": "whois.cnnic.cn"
   },
   {
     "domain": "xn--fiqz9s",
-    "whois_server_url": "cwhois.cnnic.cn"
-  },
-  {
-    "domain": "xn--fjq720a",
-    "whois_server_url": "whois.nic.xn--fjq720a"
-  },
-  {
-    "domain": "xn--flw351e",
-    "whois_server_url": "whois.nic.google"
+    "whois_server_url": "whois.cnnic.cn"
   },
   {
     "domain": "xn--fpcrj9c3d",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--fzys8d69uvgm",
     "whois_server_url": "whois.nic.xn--fzys8d69uvgm"
   },
   {
+    "domain": "xn--g2xx48c",
+    "whois_server_url": "whois.nic.xn--g2xx48c"
+  },
+  {
+    "domain": "xn--gckr3f0f",
+    "whois_server_url": "whois.nic.xn--gckr3f0f"
+  },
+  {
     "domain": "xn--gecrj9c",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
+  },
+  {
+    "domain": "xn--gk3at1e",
+    "whois_server_url": "whois.nic.xn--gk3at1e"
   },
   {
     "domain": "xn--h2breg3eve",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--h2brj9c",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--h2brj9c8c",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--hxt814e",
-    "whois_server_url": "whois.gtld.knet.cn"
+    "whois_server_url": "whois.gtld.zdns.cn"
   },
   {
     "domain": "xn--i1b6b1a6a2e",
@@ -4736,8 +3020,8 @@
     "whois_server_url": "whois.hkirc.hk"
   },
   {
-    "domain": "xn--jlq480n2rg",
-    "whois_server_url": "whois.nic.xn--jlq480n2rg"
+    "domain": "xn--jvr189m",
+    "whois_server_url": "whois.nic.xn--jvr189m"
   },
   {
     "domain": "xn--kcrx77d1x4a",
@@ -4754,6 +3038,10 @@
   {
     "domain": "xn--kput3i",
     "whois_server_url": "whois.nic.xn--kput3i"
+  },
+  {
+    "domain": "xn--l1acc",
+    "whois_server_url": "whois.mn"
   },
   {
     "domain": "xn--lgbbat1ad8j",
@@ -4785,15 +3073,19 @@
   },
   {
     "domain": "xn--mgbbh1a",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--mgbbh1a71e",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--mgbca7dzdo",
     "whois_server_url": "whois.nic.xn--mgbca7dzdo"
+  },
+  {
+    "domain": "xn--mgbcpq6gpa1a",
+    "whois_server_url": "whois.bhregistry.bh"
   },
   {
     "domain": "xn--mgberp4a5d4ar",
@@ -4801,15 +3093,11 @@
   },
   {
     "domain": "xn--mgbgu82a",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--mgbi4ecexp",
     "whois_server_url": "whois.nic.xn--mgbi4ecexp"
-  },
-  {
-    "domain": "xn--mgbt3dhd",
-    "whois_server_url": "whois.nic.xn--mgbt3dhd"
   },
   {
     "domain": "xn--mgbtx2b",
@@ -4860,10 +3148,6 @@
     "whois_server_url": "whois.tld.sy"
   },
   {
-    "domain": "xn--p1acf",
-    "whois_server_url": "whois.nic.xn--p1acf"
-  },
-  {
     "domain": "xn--p1ai",
     "whois_server_url": "whois.tcinet.ru"
   },
@@ -4880,24 +3164,20 @@
     "whois_server_url": "whois.nic.la"
   },
   {
-    "domain": "xn--q9jyb4c",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
-    "domain": "xn--qcka1pmc",
-    "whois_server_url": "whois.nic.google"
-  },
-  {
     "domain": "xn--qxa6a",
     "whois_server_url": "whois.eu"
   },
   {
+    "domain": "xn--rovu88b",
+    "whois_server_url": "whois.nic.xn--rovu88b"
+  },
+  {
     "domain": "xn--rvc1e0am3e",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--s9brj9c",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--ses554g",
@@ -4916,20 +3196,12 @@
     "whois_server_url": "whois.nic.xn--tiq49xqyj"
   },
   {
-    "domain": "xn--unup4y",
-    "whois_server_url": "whois.nic.xn--unup4y"
-  },
-  {
     "domain": "xn--vermgensberater-ctb",
     "whois_server_url": "whois.nic.xn--vermgensberater-ctb"
   },
   {
     "domain": "xn--vermgensberatung-pwb",
     "whois_server_url": "whois.nic.xn--vermgensberatung-pwb"
-  },
-  {
-    "domain": "xn--vhquv",
-    "whois_server_url": "whois.nic.xn--vhquv"
   },
   {
     "domain": "xn--vuq861b",
@@ -4953,7 +3225,7 @@
   },
   {
     "domain": "xn--xkc2dl3a5ee0h",
-    "whois_server_url": "whois.registry.in"
+    "whois_server_url": "whois.nixiregistry.in"
   },
   {
     "domain": "xn--y9a3aq",
@@ -4969,7 +3241,7 @@
   },
   {
     "domain": "xn--zfr164b",
-    "whois_server_url": "whois.conac.cn"
+    "whois_server_url": "whois.nic.xn--zfr164b"
   },
   {
     "domain": "xxx",
@@ -4988,32 +3260,16 @@
     "whois_server_url": "whois.nic.yahoo"
   },
   {
-    "domain": "yamaxun",
-    "whois_server_url": "whois.nic.yamaxun"
+    "domain": "yandex",
+    "whois_server_url": "whois.nic.yandex"
   },
   {
     "domain": "ye",
     "whois_server_url": "whois.y.net.ye"
   },
   {
-    "domain": "yodobashi",
-    "whois_server_url": "whois.nic.gmo"
-  },
-  {
     "domain": "yoga",
     "whois_server_url": "whois.nic.yoga"
-  },
-  {
-    "domain": "yokohama",
-    "whois_server_url": "whois.nic.yokohama"
-  },
-  {
-    "domain": "you",
-    "whois_server_url": "whois.nic.you"
-  },
-  {
-    "domain": "youtube",
-    "whois_server_url": "whois.nic.google"
   },
   {
     "domain": "yt",
@@ -5024,24 +3280,12 @@
     "whois_server_url": "whois.teleinfo.cn"
   },
   {
-    "domain": "zappos",
-    "whois_server_url": "whois.nic.zappos"
-  },
-  {
-    "domain": "zara",
-    "whois_server_url": "whois.nic.zara"
-  },
-  {
-    "domain": "zip",
-    "whois_server_url": "whois.nic.google"
+    "domain": "zero",
+    "whois_server_url": "whois.nic.zero"
   },
   {
     "domain": "zm",
     "whois_server_url": "whois.zicta.zm"
-  },
-  {
-    "domain": "zone",
-    "whois_server_url": "whois.nic.zone"
   },
   {
     "domain": "zuerich",
