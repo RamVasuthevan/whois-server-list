@@ -73,6 +73,7 @@
 | bbt | whois.nic.bbt |
 | bcg | whois.nic.bcg |
 | bcn | whois.nic.bcn |
+| bd | whois.btcl.net.bd |
 | be | whois.dns.be |
 | beats | whois.nic.beats |
 | beauty | whois.nic.beauty |

@@ -292,6 +292,10 @@
     "whois_server_url": "whois.nic.bcn"
   },
   {
+    "domain": "bd",
+    "whois_server_url": "whois.btcl.net.bd"
+  },
+  {
     "domain": "be",
     "whois_server_url": "whois.dns.be"
   },
