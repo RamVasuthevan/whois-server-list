@@ -87,6 +87,7 @@ It does not contain:
 | .bbt | [whois.nic.bbt](https://whois.nic.bbt)|
 | .bcg | [whois.nic.bcg](https://whois.nic.bcg)|
 | .bcn | [whois.nic.bcn](https://whois.nic.bcn)|
+| .bd | [whois.btcl.net.bd](https://whois.btcl.net.bd)|
 | .be | [whois.dns.be](https://whois.dns.be)|
 | .beats | [whois.nic.beats](https://whois.nic.beats)|
 | .beauty | [whois.nic.beauty](https://whois.nic.beauty)|
